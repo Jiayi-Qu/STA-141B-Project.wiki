@@ -18,4 +18,4 @@ In our project, our work is divided into two part, data visualization and data a
 For data analysis, we use multi-class classification in Machine Learning where the class labels are the star ratings out of 5. We combine the unigrams feature extraction with 2 supervised learning algorithms, Multinomial Naive Bayes and linear support vector classification(SVC) to build our prediction models.
 
 ## Data Visualization
-![](STA-141B-Project/Picture1.png)
+![](https://github.com/Jiayi-Qu/STA-141B-Project/blob/master/Picture1.png)
